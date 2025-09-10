@@ -1,0 +1,156 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #845bae, #86760e7d);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.login-container {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    width: 350px;
+    text-align: center;
+}
+
+.login-container h2 {
+    margin-bottom: 30px;
+    color: #333;
+}
+
+
+
+.error {
+    color: #ff4d4f;
+    font-size: 13px;
+    margin: 5px 0;
+    padding: 4px 8px;
+    background-color: #ffe6e6;
+    border-left: 3px solid #ff4d4f;
+    border-radius: 4px;
+}
+
+body {
+    font-family: "Tahoma", sans-serif;
+    background: #f5f6fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 320px;
+}
+
+.login-box h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #333;
+}
+
+.login-box input[type="text"],
+.login-box input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+}
+
+.login-box input[type="submit"] {
+    width: 100%;
+    background: #3498db;
+    border: none;
+    padding: 12px;
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-box input[type="submit"]:hover {
+    background: #2980b9;
+}
+
+.error {
+    color: red;
+    font-size: 13px;
+    margin: 4px 0;
+}
+
+.error-box {
+    background: #ffe6e6;
+    color: #d63031;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.login-container input[type="text"],
+.login-container input[type="password"] {
+    width: 95%;
+    padding: 12px 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.login-container input[type="submit"] {
+    width: 95%;
+    padding: 12px;
+    background-color: #2575fc;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.3s;
+}
+
+.login-container input[type="submit"]:hover {
+    background-color: #6a11cb;
+}
+
+.success-msg {
+    color: #28a745;
+    font-size: 13px;
+    margin: 5px 0;
+    padding: 4px 8px;
+    background-color: #e6f9ee;
+    border-left: 3px solid #28a745;
+    border-radius: 4px;
+    margin-top: 20px;
+}
+
+
+.error {
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.login-container a {
+    display: block;
+    margin-top: 15px;
+    color: #2575fc;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.login-container a:hover {
+    text-decoration: underline;
+}
